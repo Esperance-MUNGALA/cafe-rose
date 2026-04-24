@@ -1,0 +1,148 @@
+/*resete style pour s'assurer que tous les navigateurs n'affichent pas*/
+* {
+  margin: 0; /*supprimer les marges externes par defaut */
+  padding: 0; /*supprimer les marges internes par defaut */
+  font-family: arial, sans-serif; /*définir la police globale de la page */
+  box-sizing: border-box; /*permet de garder la taille des éléments corrects*/
+}
+/*===EN-TETE (HEADER)===*/
+/*Conteneur de l'en-tete*/
+header {
+  background-color: black; /*définir une couleur de fond noir*/
+  opacity: 0.8; /*rend légèrement transparent l'en-tete*/
+  padding: 15px 5%; /*ajoute un espace interieur (haut et bas : 15px, gauche et droite : 5px)*/
+}
+/*structure du header : texte à gauche et menu à droite*/
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+/*Style du logo CAFE ROSE*/
+.logo {
+  color: pink;
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo span {
+  color: white;
+}
+/* ==== MENU DE NAVIGATION ====*/
+/*Style du menu*/
+.nav-links {
+  list-style: none; /*Supprimer les puces du memu*/
+  display: flex; /*placer les éléments du menu sur une seule ligne*/
+}
+/*Espacement entre les éléments du menu*/
+.nav-links li {
+  margin-left: 20px;
+}
+/*Style des liens du menu*/
+.nav-links a {
+  color: white;
+  text-decoration: none; /*Retirer le soulignement*/
+  font-size: 18px;
+}
+/*==== IMAGE PRINCIPALE ====*/
+.hero img {
+  width: 100%; /*L'image prend toute la largeur de la page*/
+  height: auto; /*ajuste automatiquement la hauteur*/
+  display: block; /*convertir l'image qui est de type inline en type block pour qu'elle occupe tout l'espace*/
+}
+/*===== SECTION AVEC FORMULAIRE ET VIDEO =====*/
+/*Conteneur principal regroupant le formulaire et la video*/
+.content-section {
+  display: flex; /*utilisation de flex pour aligner les éléments sur une seule ligne*/
+  justify-content: space-between;
+  align-items: center;
+  width: 90%; /*90 au lieu de 100 pour éviter de toucher les bordures de la page*/
+  max-width: 1200px;
+  margin: 50px auto; /*l'espace en externe en haut et en bas de 50px et centré horizontalement*/
+}
+/*===== FORMULAIRE D'INSCRPTION ====*/
+/*Conteneur du formulaire*/
+.form-section {
+  width: 45%; /*le formulaire prend 45% qui est la moitié de la largeur*/
+  background-color: black;
+  opacity: 0.8;
+  color: white;
+  padding: 20px;
+}
+/*style du titre du formulaire*/
+.form-section h2 {
+  text-align: center;
+  margin-bottom: 20px; /*pour mettre de l'espace en bas du titre*/
+}
+/*Style des labels*/
+form label {
+  margin-top: 10px;
+  display: block; /*les deux propriétés permettent de créer de l'espace entre les labels (nom, prenom...)*/
+}
+/*Style des champs de saisie*/
+form input {
+  width: 100%; /*les champs prennent toute la largeur disponible*/
+  padding: 4px; /*ajoute de l'espace à l'intérieur du champ*/
+  margin-top: 5px; /*espace en dessus de chaque champ*/
+  border-radius: 5px; /*pour arondir les coins de bordures*/
+  border: none; /*pour retirer les bordures par défaut qui entourent le champ*/
+}
+/*Style du bouton*/
+button {
+  width: 100%; /*le bouton prend toute la largeur*/
+  padding: 6px; /*ajouter espace interne pour eviter texte collé aux bordures*/
+  margin-top: 15px; /*espacement en dessus du bouton*/
+  border: none; /*enlever les bordures du bouton*/
+  background-color: pink;
+  font-size: 16px;
+  font-weight: bold;
+  font-style: italic;
+}
+/*====== VIDEO ======*/
+/*Conteneur de la vidéo*/
+.video-section {
+  width: 45%; /*prend la moitié de la secton*/
+}
+/*Style de la vidéo*/
+.video-section video {
+  width: 100%; /*la video prend toute la largeur de div*/
+  border-radius: 8px; /*arondi légèrement les coins de la video*/
+}
+/*======= PIED DE PAGE =======*/
+footer {
+  background-color: black;
+  opacity: 0.8;
+  color: white;
+  padding: 15px; /*ajouter espace interne pour eviter texte collé aux bordures*/
+  text-align: center;
+  margin-top: 50px;
+}
+ 
+/*===== RESPONSIVITE ====*/
+/* Règles CSS appliquées aux écrans de taille inférieure à 768px */
+@media (max-width:768px) {
+  /*Ajustement du header : alignement en colonne */
+.nav-container {
+  flex-direction: column;
+  text-align: center;
+}
+/*Menu : affiche les éléments en colonne*/
+.nav-links {
+  flex-direction: column;
+  margin-top: 10px;
+}
+.nav-links li {
+  margin: 5px 0; /*créer espace entre éléments du menu en haut et bas*/
+}
+/*Formulaire et vidéo passent en colonne*/
+.content-section {
+  flex-direction: column; /*mettre la video en dessous du formulaire*/
+  align-items: center;
+}
+/*Style du formulaire et de la video*/
+.form-section, .video-section {
+  width: 100%;
+  margin-bottom: 20px;
+}
+}
